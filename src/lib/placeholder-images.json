@@ -1,0 +1,82 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-1",
+      "description": "A road cutting through a dense, green forest.",
+      "imageUrl": "https://res.cloudinary.com/ddbgqzdpj/image/upload/v1767722250/xiao-ying-1QGqRSC-4gA-unsplash_tunggi.jpg",
+      "imageHint": "forest road"
+    },
+    {
+      "id": "mayan-ruin",
+      "description": "Close-up of mayan ruins architecture",
+      "imageUrl": "https://images.unsplash.com/photo-1518098328163-952de6a146b2?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "mayan architecture"
+    },
+    {
+      "id": "property-1",
+      "description": "A stunning cenote with crystal clear turquoise water, surrounded by lush jungle and hanging vines.",
+      "imageUrl": "https://images.unsplash.com/photo-1516694189339-a79b8c2ab398?q=80&w=1964&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "cenote jungle"
+    },
+    {
+      "id": "property-2",
+      "description": "A tranquil path through a dense, green tropical forest with sunlight filtering through the canopy.",
+      "imageUrl": "https://images.unsplash.com/photo-1425913397330-cf8af2ff40a1?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "jungle path"
+    },
+    {
+      "id": "property-3",
+      "description": "Lush green landscape with palm trees under a dramatic sunset sky.",
+      "imageUrl": "https://images.unsplash.com/photo-1507525428034-b723a996f3ea?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "tropical sunset"
+    },
+    {
+      "id": "property-4",
+      "description": "Old stone walls of a hacienda being reclaimed by lush green jungle foliage, with dramatic lighting.",
+      "imageUrl": "https://images.unsplash.com/photo-1528006529334-7d5b4a282f6b?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "hacienda ruins"
+    },
+    {
+      "id": "developer-1",
+      "description": "Modern architectural building by a developer",
+      "imageUrl": "https://images.unsplash.com/photo-1546349851-64285be8e9fa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtb2Rlcm4lMjBhcmNoaXRlY3R1cmV8ZW58MHx8fHwxNzY3NjkzNDYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern architecture"
+    },
+    {
+      "id": "map-background",
+      "description": "Artistic map illustration of a road through a green area",
+      "imageUrl": "https://images.unsplash.com/photo-1542338320-a336c4f27d59?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "map illustration"
+    },
+    {
+      "id": "development-urbana",
+      "description": "Lush jungle canopy with sunlight filtering through, creating a sense of peace and luxury.",
+      "imageUrl": "https://images.unsplash.com/photo-1546349851-64285be8e9fa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtb2Rlcm4lMjBhcmNoaXRlY3R1cmV8ZW58MHx8fHwxNzY3NjkzNDYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern architecture"
+    },
+    {
+      "id": "development-iktaria",
+      "description": "A tranquil, luxurious pool surrounded by lush tropical vegetation, conveying peace and exclusivity.",
+      "imageUrl": "https://images.unsplash.com/photo-1574725097509-fb5d23a9d86d?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "luxury pool"
+    },
+    {
+      "id": "development-ameli",
+      "description": "Expansive green field under a clear blue sky, representing a fresh, campestral lifestyle.",
+      "imageUrl": "https://images.unsplash.com/photo-1444930694458-01babf71870c?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "green field"
+    },
+    {
+      "id": "development-apogeo",
+      "description": "A modern, upscale residential building with clean lines, representing a premier development.",
+      "imageUrl": "https://plus.unsplash.com/premium_photo-1676517308564-42b45298ddf2?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "modern residential"
+    },
+    {
+      "id": "advisor-photo",
+      "description": "Portrait of a friendly and professional real estate advisor.",
+      "imageUrl": "https://res.cloudinary.com/ddbgqzdpj/image/upload/v1767737257/photo-1599566150163-29194dcaad36_1_c8jmqn.png",
+      "imageHint": "professional portrait"
+    }
+  ]
+}
