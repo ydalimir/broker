@@ -1,4 +1,5 @@
 'use client';
+import React, { useState } from 'react';
 import Image from 'next/image';
 import placeholderData from '@/lib/placeholder-images.json';
 import { Card, CardContent } from './ui/card';
@@ -77,6 +78,8 @@ const DeveloperCard = ({ developer, isFeatured }: { developer: typeof developers
 
 
 export default function FeaturedDevelopments() {
+  const [featuredDev, setFeaturedDev] = useState('iktaria');
+
   return (
     <section id="desarrolladoras" className="w-full bg-background py-16 md:py-24">
        <div className="container max-w-7xl mx-auto px-4">
@@ -84,9 +87,17 @@ export default function FeaturedDevelopments() {
             <h2 className="font-headline text-3xl md:text-4xl font-bold">Nuestros Proyectos</h2>
         </div>
         
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div 
+          className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"
+          onMouseLeave={() => setFeaturedDev('iktaria')}
+        >
             {developers.map((dev) => (
-                <DeveloperCard key={dev.id} developer={dev} isFeatured={dev.id === 'iktaria'} />
+                <div 
+                  key={dev.id}
+                  onMouseEnter={() => setFeaturedDev(dev.id)}
+                >
+                  <DeveloperCard developer={dev} isFeatured={featuredDev === dev.id} />
+                </div>
             ))}
         </div>
 
