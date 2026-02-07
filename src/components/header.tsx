@@ -12,7 +12,6 @@ const navLinks = [
     { href: '#proyecto', label: 'Lotes' },
     { href: '#desarrolladoras', label: 'Desarrolladoras' },
     { href: '#proposicion', label: 'Propuesta de Valor' },
-    { href: '#servicios', label: 'Servicios' },
     { href: '#contacto', label: 'Contacto' },
 ];
 
