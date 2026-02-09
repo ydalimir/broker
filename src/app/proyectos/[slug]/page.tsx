@@ -12,6 +12,7 @@ import placeholderData from '@/lib/placeholder-images.json';
 import Logo from '@/components/logo';
 import { BrochureForm } from '@/components/brochure-form';
 import ProjectGallery from '@/components/project-gallery';
+import { cn } from '@/lib/utils';
 
 export function generateStaticParams() {
   return developers.map((dev) => ({
@@ -132,7 +133,10 @@ export default function ProjectPage({ params }: { params: { slug: string } }) {
                         {developer.longDescription && <p className="mt-6 text-white/80 text-sm leading-relaxed">{developer.longDescription}</p>}
                         <BrochureForm projectName={developer.name} />
                     </div>
-                    <div className="relative aspect-square w-full h-full min-h-[400px] md:min-h-0 rounded-2xl overflow-hidden shadow-xl border border-border/20">
+                    <div className={cn(
+                        "relative aspect-square w-full h-full min-h-[400px] md:min-h-0 rounded-2xl overflow-hidden shadow-xl border border-border/20",
+                        developer.id === 'ameli' && 'bg-white'
+                    )}>
                         {mapImage && (
                             <Image
                                 src={mapImage.imageUrl}
