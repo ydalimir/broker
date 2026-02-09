@@ -1,7 +1,7 @@
 import Image from 'next/image';
 
 export default function PropertyListings() {
-  const imageUrl = "https://res.cloudinary.com/ddbgqzdpj/image/upload/v1767725480/photo-1479839672679-a46483c0e7c8_1_-_Editada_mbnqsd.png";
+  const imageUrl = "https://res.cloudinary.com/ddbgqzdpj/image/upload/v1770654393/IMAGEN_DE_FONDO_PARA_IKTARIA_ubtnr7.png";
 
   return (
     <section id="proyecto" className="py-16 md:py-24 bg-card">
