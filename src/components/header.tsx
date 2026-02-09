@@ -12,6 +12,7 @@ const navLinks = [
     { href: '#inicio', label: 'Inicio' },
     { href: '#proyecto', label: 'Nosotros' },
     { href: '#desarrolladoras', label: 'Proyectos' },
+    { href: '#proposicion', label: 'Propuesta' },
     { href: '#contacto', label: 'Contacto' },
 ];
 

@@ -19,6 +19,7 @@ export default function Footer() {
               <li><Link href="#inicio" className="hover:text-foreground">Inicio</Link></li>
               <li><Link href="#proyecto" className="hover:text-foreground">Nosotros</Link></li>
               <li><Link href="#desarrolladoras" className="hover:text-foreground">Proyectos</Link></li>
+              <li><Link href="#proposicion" className="hover:text-foreground">Propuesta</Link></li>
               <li><Link href="#contacto" className="hover:text-foreground">Contacto</Link></li>
             </ul>
           </div>
