@@ -18,7 +18,7 @@ export default function Footer() {
             <ul className="space-y-2 text-muted-foreground">
               <li><Link href="#inicio" className="hover:text-foreground">Inicio</Link></li>
               <li><Link href="#proyecto" className="hover:text-foreground">Lotes</Link></li>
-              <li><Link href="#desarrolladoras" className="hover:text-foreground">Desarrolladoras</Link></li>
+              <li><Link href="#desarrolladoras" className="hover:text-foreground">Proyectos</Link></li>
               <li><Link href="#contacto" className="hover:text-foreground">Contacto</Link></li>
             </ul>
           </div>

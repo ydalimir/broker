@@ -10,7 +10,7 @@ import Logo from './logo';
 
 const navLinks = [
     { href: '#proyecto', label: 'Lotes' },
-    { href: '#desarrolladoras', label: 'Desarrolladoras' },
+    { href: '#desarrolladoras', label: 'Proyectos' },
     { href: '#proposicion', label: 'Propuesta de Valor' },
     { href: '#contacto', label: 'Contacto' },
 ];
