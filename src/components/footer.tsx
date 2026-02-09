@@ -1,5 +1,6 @@
 import Link from 'next/link';
-import { Facebook, Instagram } from 'lucide-react';
+import { Facebook, Instagram, Youtube } from 'lucide-react';
+import TikTokIcon from './icons/tiktok';
 
 export default function Footer() {
   return (
@@ -33,13 +34,21 @@ export default function Footer() {
           <div>
             <h4 className="font-bold mb-4">Redes Sociales</h4>
              <div className="flex flex-col gap-3">
-              <Link href="https://www.facebook.com/people/TerraCapital/61584513932216/?rdid=SIlvZyol6OA5nlGZ&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F16jUWhgjKx%2F" className="flex items-center gap-2 text-muted-foreground hover:text-foreground text-base">
+              <Link href="https://www.facebook.com/share/1DWdMP2WGP/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-muted-foreground hover:text-foreground text-base">
                 <Facebook className="w-5 h-5" />
                 <span>Facebook</span>
               </Link>
-              <Link href="#" className="flex items-center gap-2 text-muted-foreground hover:text-foreground text-base">
+              <Link href="https://www.instagram.com/cimesigues/tagged/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-muted-foreground hover:text-foreground text-base">
                 <Instagram className="w-5 h-5" />
                 <span>Instagram</span>
+              </Link>
+              <Link href="https://www.youtube.com/@TerraCapitalMX" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-muted-foreground hover:text-foreground text-base">
+                <Youtube className="w-5 h-5" />
+                <span>YouTube</span>
+              </Link>
+              <Link href="https://www.tiktok.com/@cimesigues1?is_from_webapp=1&sender_device=pc" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-muted-foreground hover:text-foreground text-base">
+                <TikTokIcon className="w-5 h-5" />
+                <span>TikTok</span>
               </Link>
             </div>
           </div>

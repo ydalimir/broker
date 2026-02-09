@@ -9,8 +9,9 @@ import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from '
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
 import { useToast } from '@/hooks/use-toast';
-import { Facebook, Instagram, Youtube, Linkedin, Mail, Phone, MapPin } from 'lucide-react';
+import { Facebook, Instagram, Youtube, Mail, Phone, MapPin } from 'lucide-react';
 import Link from 'next/link';
+import TikTokIcon from './icons/tiktok';
 
 const formSchema = z.object({
   name: z.string().min(2, { message: 'El nombre debe tener al menos 2 caracteres.' }),
@@ -20,10 +21,10 @@ const formSchema = z.object({
 });
 
 const socialLinks = [
-    { name: 'Facebook', href: 'https://www.facebook.com/people/TerraCapital/61584513932216/?rdid=SIlvZyol6OA5nlGZ&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F16jUWhgjKx%2F', icon: Facebook },
-    { name: 'Instagram', href: '#', icon: Instagram },
-    { name: 'YouTube', href: '#', icon: Youtube },
-    { name: 'LinkedIn', href: '#', icon: Linkedin },
+    { name: 'Facebook', href: 'https://www.facebook.com/share/1DWdMP2WGP/', icon: Facebook },
+    { name: 'Instagram', href: 'https://www.instagram.com/cimesigues/tagged/', icon: Instagram },
+    { name: 'YouTube', href: 'https://www.youtube.com/@TerraCapitalMX', icon: Youtube },
+    { name: 'TikTok', href: 'https://www.tiktok.com/@cimesigues1?is_from_webapp=1&sender_device=pc', icon: TikTokIcon },
   ];
 
 export default function ContactSection() {
