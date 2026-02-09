@@ -17,13 +17,13 @@ export default function PropertyListings() {
             />
           </div>
           <div>
-            <h2 className="font-headline text-3xl md:text-4xl font-bold text-primary">El Secreto del Crecimiento Inmobiliario en Yucatán</h2>
+            <h2 className="font-headline text-3xl md:text-4xl font-bold text-primary">Enfoque inversión inteligente</h2>
             <div className="mt-6 space-y-4 text-muted-foreground">
                 <p>
-                Terra Capital MID te abre las puertas al vibrante mercado de bienes raíces de Mérida, un epicentro de cultura, seguridad y crecimiento económico. Conectamos oportunidades de inversión con visión de futuro.
+                El Nuevo Epicentro de la Inversión Inmobiliaria en Yucatán. Mérida se ha consolidado como uno de los mercados inmobiliarios con mayor crecimiento y estabilidad en México. En Terra Capital MID identificamos y conectamos oportunidades estratégicas de inversión con alto potencial de plusvalía, respaldadas por análisis de mercado, ubicación y proyección a largo plazo.
                 </p>
                 <p>
-                Te guiamos a través de un portafolio de terrenos residenciales cuidadosamente seleccionados, ubicados en puntos estratégicos que prometen no solo un hogar, sino un legado de valor y plusvalía.
+                Nuestro portafolio de terrenos residenciales ha sido cuidadosamente seleccionado en zonas clave de desarrollo, donde el crecimiento urbano, la seguridad y la demanda sostenida convergen para transformar cada inversión en patrimonio sólido y rentable.
                 </p>
             </div>
           </div>
