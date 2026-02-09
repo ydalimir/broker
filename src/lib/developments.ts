@@ -79,15 +79,15 @@ export const developers = [
     ]
   },
   {
-    id: 'apogeo',
-    name: 'APOGEO',
-    subtitle: 'SAN ANTONIO NORTE',
+    id: 'san-antonio-norte',
+    name: 'SAN ANTONIO NORTE',
+    subtitle: 'LOTES RESIDENCIALES',
     description: 'Lotes residenciales de primer nivel en una de las zonas con mayor proyección y desarrollo de Mérida.',
-    longDescription: 'Apogeo Lotes Residenciales. El punto más alto de la vida residencial en Mérida. Ubicado en San Antonio Norte, una zona privilegiada, Apogeo cuenta con lotes desde 350 m² listos para construir. Un desarrollo con infraestructura de punta y seguridad 24/7.',
-    mapImageId: 'map-apogeo',
-    imageId: 'development-apogeo',
+    longDescription: 'SAN ANTONIO NORTE representa el punto más alto de la vida residencial en Mérida. Ubicado en una zona privilegiada, este desarrollo cuenta con lotes desde 350 m² listos para construir, infraestructura de punta y seguridad 24/7.',
+    mapImageId: 'map-san-antonio-norte',
+    imageId: 'development-san-antonio-norte',
     logoUrl: 'https://res.cloudinary.com/ddbgqzdpj/image/upload/v1770661412/IMG_FEB01_ztgcjm.png',
-    path: '/proyectos/apogeo',
+    path: '/proyectos/san-antonio-norte',
     amenities: [
         'Luminaria urbana',
         'Certeza Jurídica',
@@ -98,7 +98,7 @@ export const developers = [
         'Permisos al día',
     ],
     gallery: [
-        'development-apogeo',
+        'development-san-antonio-norte',
         'property-3',
         'property-2',
         'property-1',

@@ -67,7 +67,7 @@
       "imageHint": "green field"
     },
     {
-      "id": "development-apogeo",
+      "id": "development-san-antonio-norte",
       "description": "A modern, upscale residential building with clean lines, representing a premier development.",
       "imageUrl": "https://res.cloudinary.com/ddbgqzdpj/image/upload/v1770656670/IMAGEN_DE_FONDO_PROYECTO_SAN_ANTONIO_NORTE_rignas.png",
       "imageHint": "modern residential"
@@ -85,8 +85,8 @@
       "imageHint": "project map"
     },
     {
-      "id": "map-apogeo",
-      "description": "Map for Apogeo project",
+      "id": "map-san-antonio-norte",
+      "description": "Map for SAN ANTONIO NORTE project",
       "imageUrl": "",
       "imageHint": "project map"
     },
