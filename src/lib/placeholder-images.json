@@ -173,6 +173,42 @@
       "description": "Iktaria project gallery image 7",
       "imageUrl": "https://res.cloudinary.com/ddbgqzdpj/image/upload/v1770663063/15-de-Noviembre-Desayuno6-1_suu94w.png",
       "imageHint": "community meeting"
+    },
+    {
+      "id": "ameli-gallery-1",
+      "description": "Ameli Conkal Campestre project image 1",
+      "imageUrl": "https://res.cloudinary.com/ddbgqzdpj/image/upload/v1770663946/ameli-conkal-campestre_fzb7ps.jpg",
+      "imageHint": "residential project"
+    },
+    {
+      "id": "ameli-gallery-2",
+      "description": "Ameli Conkal Campestre project image 2",
+      "imageUrl": "https://res.cloudinary.com/ddbgqzdpj/image/upload/v1770663944/ameli2_oi2fwk.jpg",
+      "imageHint": "land plot"
+    },
+    {
+      "id": "ameli-gallery-3",
+      "description": "Ameli Conkal Campestre project image 3",
+      "imageUrl": "https://res.cloudinary.com/ddbgqzdpj/image/upload/v1770663942/ameli2_nhrumw.png",
+      "imageHint": "development plan"
+    },
+    {
+      "id": "ameli-gallery-4",
+      "description": "Ameli Conkal Campestre project image 4",
+      "imageUrl": "https://res.cloudinary.com/ddbgqzdpj/image/upload/v1770663941/ameli3_wi3qpw.png",
+      "imageHint": "development render"
+    },
+    {
+      "id": "ameli-gallery-5",
+      "description": "Ameli Conkal Campestre project image 5",
+      "imageUrl": "https://res.cloudinary.com/ddbgqzdpj/image/upload/v1770663913/terrenos-en-conkal_zvfrk5.jpg",
+      "imageHint": "land plot area"
+    },
+    {
+      "id": "ameli-gallery-6",
+      "description": "Ameli Conkal Campestre project image 6",
+      "imageUrl": "https://res.cloudinary.com/ddbgqzdpj/image/upload/v1770663912/terrenos_en_conkal_campestre_20M-1-1-scaled_q8hvai.png",
+      "imageHint": "investment plot"
     }
   ]
 }

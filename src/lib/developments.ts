@@ -70,12 +70,12 @@ export const developers = [
         'Pozos de Drenaje Pluvial',
     ],
     gallery: [
-        'development-ameli',
-        'property-2',
-        'property-1',
-        'property-4',
-        'property-3',
-        'hero-1'
+        'ameli-gallery-1',
+        'ameli-gallery-2',
+        'ameli-gallery-3',
+        'ameli-gallery-4',
+        'ameli-gallery-5',
+        'ameli-gallery-6'
     ]
   },
   {
