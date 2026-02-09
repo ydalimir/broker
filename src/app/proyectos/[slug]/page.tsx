@@ -9,6 +9,7 @@ import { Card, CardContent } from '@/components/ui/card';
 import { UsersRound, Square, ShieldCheck } from 'lucide-react';
 import { developers } from '@/lib/developments';
 import placeholderData from '@/lib/placeholder-images.json';
+import Logo from '@/components/logo';
 
 export function generateStaticParams() {
   return developers.map((dev) => ({
@@ -81,16 +82,11 @@ export default function ProjectPage({ params }: { params: { slug: string } }) {
         <section className="py-16 md:py-24 bg-card/50">
             <div className="container max-w-6xl mx-auto px-4">
                 <div className="grid md:grid-cols-5 gap-8 items-center">
-                    {/* Left part: Grupo ORBA */}
+                    {/* Left part: Terra Capital MID */}
                     <div className="md:col-span-2 bg-gradient-to-br from-gray-900 to-black text-white p-8 rounded-2xl shadow-2xl flex flex-col justify-center items-center text-center h-full transition-all duration-300 hover:shadow-primary/20 hover:-translate-y-1">
-                        <p className="text-sm font-light tracking-wider text-white/60">Socio Desarrollador de Confianza</p>
-                        <div className="relative w-56 h-28 my-4">
-                            <Image 
-                                src="https://res.cloudinary.com/ddbgqzdpj/image/upload/v1770659616/grupo-orba-logo-white_u8x2zy.png" 
-                                alt="Grupo Orba Logo"
-                                fill
-                                className="object-contain drop-shadow-lg"
-                            />
+                        <p className="text-sm font-light tracking-wider text-white/60">Tu Socio Inmobiliario de Confianza</p>
+                        <div className="my-4 flex items-center justify-center">
+                            <Logo variant="white" textClassName="text-2xl" />
                         </div>
                         <div className="mt-4 flex items-center gap-3 bg-white/10 text-primary font-semibold px-4 py-2 rounded-full text-sm">
                             <ShieldCheck className="w-5 h-5"/>
