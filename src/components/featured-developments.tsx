@@ -1,9 +1,12 @@
 'use client';
 import React, { useState } from 'react';
 import Image from 'next/image';
+import Link from 'next/link';
 import placeholderData from '@/lib/placeholder-images.json';
 import { Card, CardContent } from './ui/card';
+import { Button } from './ui/button';
 import { cn } from '@/lib/utils';
+import { ArrowRight } from 'lucide-react';
 
 const developers = [
   {
@@ -11,28 +14,32 @@ const developers = [
     name: 'URBANA',
     description: 'Desarrollos que integran la naturaleza y el lujo, ofreciendo un estilo de vida exclusivo y en armonía con el entorno.',
     imageId: 'development-urbana',
-    logoUrl: 'https://res.cloudinary.com/ddbgqzdpj/image/upload/v1767732307/Dise%C3%B1o_sin_t%C3%ADtulo_29_jszsip.png'
+    logoUrl: 'https://res.cloudinary.com/ddbgqzdpj/image/upload/v1767732307/Dise%C3%B1o_sin_t%C3%ADtulo_29_jszsip.png',
+    path: '/proyectos/urbana',
   },
   {
     id: 'iktaria',
     name: 'IKTARIA',
     description: 'Lotes y macrolotes en Yaxché, una zona de alta plusvalía, perfectos para quienes buscan paz y exclusividad.',
     imageId: 'development-iktaria',
-    logoUrl: 'https://res.cloudinary.com/ddbgqzdpj/image/upload/v1767732307/Dise%C3%B1o_sin_t%C3%ADtulo_30_etrs17.png'
+    logoUrl: 'https://res.cloudinary.com/ddbgqzdpj/image/upload/v1767732307/Dise%C3%B1o_sin_t%C3%ADtulo_30_etrs17.png',
+    path: '/proyectos/iktaria',
   },
   {
     id: 'ameli',
     name: 'AMELI',
     description: 'Un concepto campestre residencial que redefine la vida en Yucatán, combinando naturaleza y modernidad.',
     imageId: 'development-ameli',
-    logoUrl: 'https://res.cloudinary.com/ddbgqzdpj/image/upload/v1767732307/Dise%C3%B1o_sin_t%C3%ADtulo_31_chiwyh.png'
+    logoUrl: 'https://res.cloudinary.com/ddbgqzdpj/image/upload/v1767732307/Dise%C3%B1o_sin_t%C3%ADtulo_31_chiwyh.png',
+    path: '/proyectos/ameli',
   },
   {
     id: 'apogeo',
     name: 'APOGEO',
     description: 'Lotes residenciales de primer nivel en una de las zonas con mayor proyección y desarrollo de Mérida.',
     imageId: 'development-apogeo',
-    logoUrl: 'https://res.cloudinary.com/ddbgqzdpj/image/upload/v1767732307/Dise%C3%B1o_sin_t%C3%ADtulo_32_l5b9ak.png'
+    logoUrl: 'https://res.cloudinary.com/ddbgqzdpj/image/upload/v1767732307/Dise%C3%B1o_sin_t%C3%ADtulo_32_l5b9ak.png',
+    path: '/proyectos/apogeo',
   }
 ];
 
@@ -42,7 +49,7 @@ const DeveloperCard = ({ developer, isFeatured }: { developer: typeof developers
     return (
       <Card 
         className={cn(
-            "bg-card border-none overflow-hidden relative aspect-[9/16] flex items-end shadow-lg transition-all duration-500 ease-in-out",
+            "bg-card border-none overflow-hidden relative aspect-[9/16] flex items-end shadow-lg transition-all duration-500 ease-in-out group",
             !isFeatured && "opacity-60 blur-sm"
         )}
       >
@@ -70,7 +77,13 @@ const DeveloperCard = ({ developer, isFeatured }: { developer: typeof developers
                   className="object-contain drop-shadow-lg"
                />
             </div>
-          <p className="text-sm text-white/80 max-w-xs">{developer.description}</p>
+          <p className="text-sm text-white/80 max-w-xs mb-6">{developer.description}</p>
+          <Button asChild size="sm" className="bg-white/10 border border-white/20 text-white backdrop-blur-sm hover:bg-white/20 transition-all duration-300 group/btn">
+              <Link href={developer.path}>
+                Comenzar
+                <ArrowRight className="ml-2 h-4 w-4 transition-transform group-hover/btn:translate-x-1" />
+              </Link>
+            </Button>
         </CardContent>
       </Card>
     );
