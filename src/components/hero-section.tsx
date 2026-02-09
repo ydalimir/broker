@@ -34,7 +34,7 @@ export default function HeroSection() {
           <div className="absolute -inset-0.5 bg-gradient-to-r from-primary to-accent rounded-full blur opacity-50 group-hover:opacity-100 transition duration-1000 group-hover:duration-200"></div>
             <Button asChild size="lg" className="relative text-base md:text-lg px-8 py-6 rounded-full font-bold shadow-lg transition-all duration-300 ease-in-out bg-gradient-to-br from-primary/90 to-primary text-primary-foreground group-hover:from-primary group-hover:to-accent">
                 <Link href="#desarrolladoras">
-                    <span>Ver Oportunidades</span>
+                    <span>Ver proyectos</span>
                     <ArrowRight className="w-5 h-5 ml-2 transition-transform duration-300 group-hover:translate-x-1" />
                 </Link>
             </Button>
