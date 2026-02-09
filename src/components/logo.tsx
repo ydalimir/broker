@@ -22,7 +22,7 @@ const Logo = () => (
         fillOpacity="0.1"
       />
     </svg>
-    <span className="font-headline text-2xl md:text-3xl font-bold text-foreground">
+    <span className="font-headline text-2xl md:text-3xl font-bold uppercase tracking-wider text-foreground">
       Terra Capital MID
     </span>
   </div>

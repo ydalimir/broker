@@ -24,10 +24,10 @@ export default function HeroSection() {
         />
       )}
       <div className="relative z-20 flex flex-col items-center justify-center h-full text-center text-white p-4">
-          <h1 className="font-headline text-4xl md:text-6xl font-bold leading-tight text-white max-w-3xl drop-shadow-md animate-fade-in-down">
+          <h1 className="font-headline text-4xl md:text-6xl font-black uppercase tracking-wider leading-tight text-white max-w-3xl drop-shadow-md animate-fade-in-down">
           Invierte Inteligente en el Futuro de Yucatán
           </h1>
-          <p className="mt-4 text-lg md:text-xl text-white/90 max-w-2xl drop-shadow-sm animate-fade-in-up animation-delay-300">
+          <p className="mt-4 text-lg md:text-xl text-white/90 max-w-2xl drop-shadow-sm animate-fade-in-up animation-delay-300 uppercase tracking-wider">
           Tu broker de confianza para lotes y terrenos residenciales en Mérida y sus alrededores.
           </p>
         <div className="relative group mt-8 animate-fade-in-up animation-delay-600">
