@@ -6,7 +6,7 @@ import Footer from '@/components/footer';
 import ContactSection from '@/components/contact-section';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
-import { CheckCircle2 } from 'lucide-react';
+import { UsersRound, Square, ShieldCheck } from 'lucide-react';
 import { developers } from '@/lib/developments';
 import placeholderData from '@/lib/placeholder-images.json';
 
@@ -78,34 +78,42 @@ export default function ProjectPage({ params }: { params: { slug: string } }) {
         </section>
 
         {/* Partner Section */}
-        <section className="py-16 md:py-24 bg-primary/5">
+        <section className="py-16 md:py-24 bg-card/50">
             <div className="container max-w-6xl mx-auto px-4">
-                <div className="grid md:grid-cols-2 gap-8 items-stretch">
-                    {/* Left Card: Grupo ORBA */}
-                    <div className="bg-gray-900 text-white p-8 sm:p-12 rounded-2xl shadow-2xl flex flex-col justify-center items-center text-center transform hover:-translate-y-2 transition-transform duration-300">
-                        <div className="relative w-64 h-32 mb-6">
+                <div className="grid md:grid-cols-5 gap-8 items-center">
+                    {/* Left part: Grupo ORBA */}
+                    <div className="md:col-span-2 bg-gradient-to-br from-gray-900 to-black text-white p-8 rounded-2xl shadow-2xl flex flex-col justify-center items-center text-center h-full transition-all duration-300 hover:shadow-primary/20 hover:-translate-y-1">
+                        <p className="text-sm font-light tracking-wider text-white/60">Socio Desarrollador de Confianza</p>
+                        <div className="relative w-56 h-28 my-4">
                             <Image 
                                 src="https://res.cloudinary.com/ddbgqzdpj/image/upload/v1770659616/grupo-orba-logo-white_u8x2zy.png" 
                                 alt="Grupo Orba Logo"
                                 fill
-                                className="object-contain"
+                                className="object-contain drop-shadow-lg"
                             />
                         </div>
-                        <p className="text-xl font-light tracking-wider text-white/80">Inversión Segura</p>
-                        <h3 className="text-3xl md:text-4xl font-bold mt-2 text-primary tracking-wide">Escrituración Inmediata</h3>
+                        <div className="mt-4 flex items-center gap-3 bg-white/10 text-primary font-semibold px-4 py-2 rounded-full text-sm">
+                            <ShieldCheck className="w-5 h-5"/>
+                            <span>Escrituración Inmediata</span>
+                        </div>
                     </div>
 
-                    {/* Right Card: Stats */}
-                    <div className="bg-card rounded-2xl shadow-2xl p-8 flex flex-col justify-center gap-8 transform hover:-translate-y-2 transition-transform duration-300">
-                        <div className="text-center">
-                            <p className="text-5xl md:text-6xl font-black text-primary drop-shadow-sm">+800</p>
-                            <p className="text-muted-foreground font-semibold mt-2 text-lg">Clientes satisfechos</p>
+                    {/* Right part: Stats */}
+                    <div className="md:col-span-3 bg-background/80 backdrop-blur-sm rounded-2xl shadow-xl border border-border/10 p-8 flex flex-col justify-center gap-8 h-full transition-all duration-300 hover:shadow-lg hover:-translate-y-1">
+                        <div className="flex flex-col sm:flex-row items-center justify-around gap-8">
+                            <div className="text-center flex flex-col items-center">
+                                <UsersRound className="w-10 h-10 text-primary/80 mb-3"/>
+                                <p className="text-5xl md:text-6xl font-black text-transparent bg-clip-text bg-gradient-to-br from-primary to-amber-300 drop-shadow-sm">+800</p>
+                                <p className="text-muted-foreground font-semibold mt-2 text-base md:text-lg">Clientes Satisfechos</p>
+                            </div>
+                            <div className="border-t sm:border-t-0 sm:border-l border-border/50 h-20 w-full sm:w-px"></div>
+                            <div className="text-center flex flex-col items-center">
+                                <Square className="w-10 h-10 text-primary/80 mb-3"/>
+                                <p className="text-5xl md:text-6xl font-black text-transparent bg-clip-text bg-gradient-to-br from-primary to-amber-300 drop-shadow-sm">+428,500</p>
+                                <p className="text-muted-foreground font-semibold mt-2 text-base md:text-lg">m² Vendidos</p>
+                            </div>
                         </div>
-                        <div className="border-t border-border w-1/3 mx-auto"></div>
-                        <div className="text-center">
-                            <p className="text-5xl md:text-6xl font-black text-primary drop-shadow-sm">+428,500</p>
-                            <p className="text-muted-foreground font-semibold mt-2 text-lg">Metros cuadrados vendidos</p>
-                        </div>
+                         <p className="text-center text-muted-foreground text-sm pt-6 mt-6 border-t border-border/20">Cifras que respaldan tu inversión y garantizan la confianza en cada proyecto.</p>
                     </div>
                 </div>
             </div>
