@@ -63,13 +63,13 @@
     {
       "id": "development-ameli",
       "description": "Expansive green field under a clear blue sky, representing a fresh, campestral lifestyle.",
-      "imageUrl": "https://images.unsplash.com/photo-1444930694458-01babf71870c?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageUrl": "https://images.unsplash.com/photo-1444930694458-01babf71870c?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%D%3D",
       "imageHint": "green field"
     },
     {
       "id": "development-apogeo",
       "description": "A modern, upscale residential building with clean lines, representing a premier development.",
-      "imageUrl": "https://plus.unsplash.com/premium_photo-1676517308564-42b45298ddf2?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageUrl": "https://res.cloudinary.com/ddbgqzdpj/image/upload/v1770656670/IMAGEN_DE_FONDO_PROYECTO_SAN_ANTONIO_NORTE_rignas.png",
       "imageHint": "modern residential"
     },
     {
