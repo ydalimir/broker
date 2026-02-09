@@ -11,6 +11,7 @@ import { developers } from '@/lib/developments';
 import placeholderData from '@/lib/placeholder-images.json';
 import Logo from '@/components/logo';
 import { BrochureForm } from '@/components/brochure-form';
+import ProjectGallery from '@/components/project-gallery';
 
 export function generateStaticParams() {
   return developers.map((dev) => ({
@@ -42,6 +43,10 @@ export default function ProjectPage({ params }: { params: { slug: string } }) {
 
   const heroImage = placeholderData.placeholderImages.find(p => p.id === developer.imageId);
   const mapImage = placeholderData.placeholderImages.find(p => p.id === developer.mapImageId);
+  const galleryImages = developer.gallery
+    .map(imageId => placeholderData.placeholderImages.find(p => p.id === imageId))
+    .filter((image): image is NonNullable<typeof image> => image !== undefined && image.imageUrl !== '');
+
 
   return (
     <div className="flex flex-col min-h-dvh bg-background text-foreground">
@@ -176,26 +181,7 @@ export default function ProjectPage({ params }: { params: { slug: string } }) {
                     <h2 className="font-headline text-3xl md:text-4xl font-bold">Galería del Proyecto</h2>
                     <p className="text-muted-foreground max-w-2xl mx-auto mt-4">Una mirada más de cerca a tu futura inversión.</p>
                 </div>
-                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-                    {developer.gallery.map((imageId, index) => {
-                        const image = placeholderData.placeholderImages.find(p => p.id === imageId);
-                        if (!image) return null;
-                        return (
-                            <Card key={index} className="overflow-hidden group shadow-lg">
-                                <div className="relative aspect-video w-full">
-                                    <Image
-                                        src={image.imageUrl}
-                                        alt={image.description}
-                                        fill
-                                        className="object-cover group-hover:scale-105 transition-transform duration-500"
-                                        sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-                                        data-ai-hint={image.imageHint}
-                                    />
-                                </div>
-                            </Card>
-                        )
-                    })}
-                </div>
+                <ProjectGallery images={galleryImages} />
             </div>
         </section>
 
