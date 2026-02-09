@@ -91,7 +91,7 @@ export const developers = [
     longDescription: 'Apogeo Lotes Residenciales. El punto más alto de la vida residencial en Mérida. Ubicado en San Antonio Norte, una zona privilegiada, Apogeo cuenta con lotes desde 350 m² listos para construir. Un desarrollo con infraestructura de punta y seguridad 24/7.',
     mapImageId: 'map-apogeo',
     imageId: 'development-apogeo',
-    logoUrl: 'https://res.cloudinary.com/ddbgqzdpj/image/upload/v1767732307/Dise%C3%B1o_sin_t%C3%ADtulo_32_l5b9ak.png',
+    logoUrl: 'https://res.cloudinary.com/ddbgqzdpj/image/upload/v1770661412/IMG_FEB01_ztgcjm.png',
     path: '/proyectos/apogeo',
     amenities: [
         'Luminaria urbana',
