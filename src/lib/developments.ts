@@ -15,12 +15,11 @@ export const developers = [
         "Ubicación estratégica: Proximidad a Tixkokob, Nolo y cercanía al Tren Maya, facilitando acceso y movilidad."
     ],
     gallery: [
-        'development-urbana',
-        'property-1',
-        'property-2',
-        'mayan-ruin',
-        'map-background',
-        'hero-1',
+        'urbana-gallery-1',
+        'urbana-gallery-2',
+        'urbana-gallery-3',
+        'urbana-gallery-4',
+        'urbana-gallery-5'
     ]
   },
   {

@@ -101,6 +101,36 @@
       "description": "Map for Urbana project",
       "imageUrl": "https://res.cloudinary.com/ddbgqzdpj/image/upload/v1770661588/URBANA-CROKIS_fedm3c.webp",
       "imageHint": "project map"
+    },
+    {
+      "id": "urbana-gallery-1",
+      "description": "Urbana project gallery image 1",
+      "imageUrl": "https://res.cloudinary.com/ddbgqzdpj/image/upload/v1770662160/uabana-pres1_zykbrd.webp",
+      "imageHint": "residential project"
+    },
+    {
+      "id": "urbana-gallery-2",
+      "description": "Urbana project gallery image 2",
+      "imageUrl": "https://res.cloudinary.com/ddbgqzdpj/image/upload/v1770662160/urbana-pres2_u66a1a.webp",
+      "imageHint": "residential area"
+    },
+    {
+      "id": "urbana-gallery-3",
+      "description": "Urbana project gallery image 3",
+      "imageUrl": "https://res.cloudinary.com/ddbgqzdpj/image/upload/v1770662159/urbana-pres3_k5jlvp.webp",
+      "imageHint": "land plot"
+    },
+    {
+      "id": "urbana-gallery-4",
+      "description": "Urbana project gallery image 4",
+      "imageUrl": "https://res.cloudinary.com/ddbgqzdpj/image/upload/v1770662159/urabana-pres4_pamilh.webp",
+      "imageHint": "development entrance"
+    },
+    {
+      "id": "urbana-gallery-5",
+      "description": "Urbana project gallery image 5",
+      "imageUrl": "https://res.cloudinary.com/ddbgqzdpj/image/upload/v1770662158/urbana-pres5_tgllms.jpg",
+      "imageHint": "community space"
     }
   ]
 }
