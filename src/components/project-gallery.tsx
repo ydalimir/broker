@@ -3,7 +3,7 @@
 import React, { useState, useEffect } from 'react';
 import Image from 'next/image';
 import { Card } from '@/components/ui/card';
-import { Dialog, DialogContent } from '@/components/ui/dialog';
+import { Dialog, DialogContent, DialogTitle } from '@/components/ui/dialog';
 import {
   Carousel,
   CarouselContent,
@@ -69,6 +69,7 @@ export default function ProjectGallery({ images }: ProjectGalleryProps) {
 
       <Dialog open={open} onOpenChange={setOpen}>
         <DialogContent className="max-w-6xl w-full p-2 bg-transparent border-none shadow-none">
+          <DialogTitle className="sr-only">Galería de Imágenes del Proyecto</DialogTitle>
           <Carousel setApi={setApi} className="w-full">
             <CarouselContent>
               {images.map((image) => (
