@@ -131,6 +131,48 @@
       "description": "Urbana project gallery image 5",
       "imageUrl": "https://res.cloudinary.com/ddbgqzdpj/image/upload/v1770662158/urbana-pres5_tgllms.jpg",
       "imageHint": "community space"
+    },
+    {
+      "id": "iktaria-gallery-1",
+      "description": "Iktaria project gallery image 1",
+      "imageUrl": "https://res.cloudinary.com/ddbgqzdpj/image/upload/v1770663086/Iktaria-yaxche-orba_y89yil.webp",
+      "imageHint": "residential project"
+    },
+    {
+      "id": "iktaria-gallery-2",
+      "description": "Iktaria project gallery image 2",
+      "imageUrl": "https://res.cloudinary.com/ddbgqzdpj/image/upload/v1770663084/Iktaria-yaxche-orba3_klwfr6.webp",
+      "imageHint": "residential area"
+    },
+    {
+      "id": "iktaria-gallery-3",
+      "description": "Iktaria project gallery image 3",
+      "imageUrl": "https://res.cloudinary.com/ddbgqzdpj/image/upload/v1770663083/Iktaria-yaxche-orba2_erwruv.webp",
+      "imageHint": "land plot"
+    },
+    {
+      "id": "iktaria-gallery-4",
+      "description": "Iktaria project gallery image 4",
+      "imageUrl": "https://res.cloudinary.com/ddbgqzdpj/image/upload/v1770663067/IMG20240124084349_oxlovl.webp",
+      "imageHint": "development details"
+    },
+    {
+      "id": "iktaria-gallery-5",
+      "description": "Iktaria project gallery image 5",
+      "imageUrl": "https://res.cloudinary.com/ddbgqzdpj/image/upload/v1770663065/IMG20240713095103_r5d31e.webp",
+      "imageHint": "community event"
+    },
+    {
+      "id": "iktaria-gallery-6",
+      "description": "Iktaria project gallery image 6",
+      "imageUrl": "https://res.cloudinary.com/ddbgqzdpj/image/upload/v1770663064/IMG20240713100025_dhn1od.webp",
+      "imageHint": "community event"
+    },
+    {
+      "id": "iktaria-gallery-7",
+      "description": "Iktaria project gallery image 7",
+      "imageUrl": "https://res.cloudinary.com/ddbgqzdpj/image/upload/v1770663063/15-de-Noviembre-Desayuno6-1_suu94w.png",
+      "imageHint": "community meeting"
     }
   ]
 }

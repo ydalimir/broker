@@ -42,12 +42,13 @@ export const developers = [
         'Vegetación y Paisajismo',
     ],
     gallery: [
-        'development-iktaria',
-        'property-4',
-        'property-3',
-        'property-2',
-        'property-1',
-        'hero-1'
+        'iktaria-gallery-1',
+        'iktaria-gallery-2',
+        'iktaria-gallery-3',
+        'iktaria-gallery-4',
+        'iktaria-gallery-5',
+        'iktaria-gallery-6',
+        'iktaria-gallery-7'
     ]
   },
   {
