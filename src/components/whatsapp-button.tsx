@@ -4,7 +4,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 
 export default function WhatsAppButton() {
-  const phoneNumber = '529995091394'; // Reemplaza con tu número de teléfono
+  const phoneNumber = '529991422396'; // Reemplaza con tu número de teléfono
   const message = 'Hola, me gustaría solicitar más información.'; // Mensaje predeterminado
   const iconUrl = 'https://res.cloudinary.com/ddbgqzdpj/image/upload/v1767735160/Dise%C3%B1o_sin_t%C3%ADtulo_34_exxgpc.png';
 

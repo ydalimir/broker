@@ -16,7 +16,7 @@ const navLinks = [
     { href: '#contacto', label: 'Contacto' },
 ];
 
-const phoneNumber = '529995091394';
+const phoneNumber = '529991422396';
 const message = 'Hola, me gustaría solicitar más información.';
 const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
 

@@ -41,7 +41,7 @@ export default function ContactSection() {
       });
     
       function onSubmit(values: z.infer<typeof formSchema>) {
-        const businessPhoneNumber = '529995091394';
+        const businessPhoneNumber = '529991422396';
         const message = `¡Hola! Estoy interesado en invertir y me gustaría recibir asesoría.\n\nMis datos son:\n*Nombre:* ${values.name}\n*Correo:* ${values.email}\n*Teléfono:* ${values.phone || 'No proporcionado'}\n*Mensaje:* ${values.message}`;
         
         const whatsappUrl = `https://wa.me/${businessPhoneNumber}?text=${encodeURIComponent(message)}`;
@@ -132,9 +132,9 @@ export default function ContactSection() {
                 <div className="border-t border-border/50 pt-8 mt-8 space-y-4">
                   <h4 className="font-headline text-xl font-bold mb-4">Información de Contacto</h4>
                   <div className="space-y-3">
-                    <a href="tel:9995091394" className="flex items-center gap-4 text-muted-foreground hover:text-foreground transition-colors">
+                    <a href="tel:9991422396" className="flex items-center gap-4 text-muted-foreground hover:text-foreground transition-colors">
                       <Phone className="w-5 h-5 text-primary" />
-                      <span>(999) 509 1394</span>
+                      <span>(999) 142 2396</span>
                     </a>
                     <a href="mailto:contacto@terracapitalmid.com" className="flex items-center gap-4 text-muted-foreground hover:text-foreground transition-colors">
                       <Mail className="w-5 h-5 text-primary" />
