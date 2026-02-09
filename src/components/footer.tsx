@@ -17,7 +17,7 @@ export default function Footer() {
             <h4 className="font-bold mb-4">Navegación</h4>
             <ul className="space-y-2 text-muted-foreground">
               <li><Link href="#inicio" className="hover:text-foreground">Inicio</Link></li>
-              <li><Link href="#proyecto" className="hover:text-foreground">Lotes</Link></li>
+              <li><Link href="#proyecto" className="hover:text-foreground">Nosotros</Link></li>
               <li><Link href="#desarrolladoras" className="hover:text-foreground">Proyectos</Link></li>
               <li><Link href="#contacto" className="hover:text-foreground">Contacto</Link></li>
             </ul>

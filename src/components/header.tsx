@@ -9,9 +9,9 @@ import { cn } from '@/lib/utils';
 import Logo from './logo';
 
 const navLinks = [
-    { href: '#proyecto', label: 'Lotes' },
+    { href: '#inicio', label: 'Inicio' },
+    { href: '#proyecto', label: 'Nosotros' },
     { href: '#desarrolladoras', label: 'Proyectos' },
-    { href: '#proposicion', label: 'Propuesta de Valor' },
     { href: '#contacto', label: 'Contacto' },
 ];
 
