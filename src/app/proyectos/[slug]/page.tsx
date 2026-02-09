@@ -5,11 +5,12 @@ import Header from '@/components/header';
 import Footer from '@/components/footer';
 import ContactSection from '@/components/contact-section';
 import { Button } from '@/components/ui/button';
-import { Card, CardContent } from '@/components/ui/card';
+import { Card } from '@/components/ui/card';
 import { UsersRound, Square, ShieldCheck } from 'lucide-react';
 import { developers } from '@/lib/developments';
 import placeholderData from '@/lib/placeholder-images.json';
 import Logo from '@/components/logo';
+import { BrochureForm } from '@/components/brochure-form';
 
 export function generateStaticParams() {
   return developers.map((dev) => ({
@@ -40,6 +41,7 @@ export default function ProjectPage({ params }: { params: { slug: string } }) {
   }
 
   const heroImage = placeholderData.placeholderImages.find(p => p.id === developer.imageId);
+  const mapImage = placeholderData.placeholderImages.find(p => p.id === developer.mapImageId);
 
   return (
     <div className="flex flex-col min-h-dvh bg-background text-foreground">
@@ -110,6 +112,31 @@ export default function ProjectPage({ params }: { params: { slug: string } }) {
                             </div>
                         </div>
                          <p className="text-center text-muted-foreground text-sm pt-6 mt-6 border-t border-border/20">Cifras que respaldan tu inversión y garantizan la confianza en cada proyecto.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        {/* Brochure/Map Section */}
+        <section className="py-16 md:py-24 bg-card">
+            <div className="container max-w-7xl mx-auto px-4">
+                <div className="grid md:grid-cols-2 gap-12 items-center">
+                    <div className="bg-gradient-to-br from-gray-900 via-gray-900 to-black text-white p-8 md:p-12 rounded-2xl shadow-2xl">
+                        <h2 className="font-headline text-3xl md:text-4xl font-bold uppercase">{developer.name}</h2>
+                        {developer.subtitle && <p className="text-primary font-semibold tracking-widest mt-1">{developer.subtitle}</p>}
+                        {developer.longDescription && <p className="mt-6 text-white/80 text-sm leading-relaxed">{developer.longDescription}</p>}
+                        <BrochureForm projectName={developer.name} />
+                    </div>
+                    <div className="relative aspect-square w-full h-full min-h-[400px] md:min-h-0 rounded-2xl overflow-hidden shadow-xl border border-border/20">
+                        {mapImage && (
+                            <Image
+                                src={mapImage.imageUrl}
+                                alt={`Mapa de ubicación de ${developer.name}`}
+                                fill
+                                className="object-contain"
+                                data-ai-hint={mapImage.imageHint}
+                            />
+                        )}
                     </div>
                 </div>
             </div>

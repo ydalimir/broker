@@ -2,7 +2,10 @@ export const developers = [
   {
     id: 'urbana',
     name: 'URBANA',
+    subtitle: 'YAXKUKUL RESIDENCIAL',
     description: 'Desarrollos que integran la naturaleza y el lujo, ofreciendo un estilo de vida exclusivo y en armonía con el entorno.',
+    longDescription: 'Urbana Yaxkukul. Un proyecto exclusivo de lotes residenciales que combinan lujo, confort y naturaleza. Ubicado en la zona de mayor crecimiento de Yucatán, garantiza una inversión con plusvalía. Ofrece terrenos desde 400 m², con amenidades de primer nivel y certeza jurídica.',
+    mapImageId: 'map-urbana',
     imageId: 'development-urbana',
     logoUrl: 'https://res.cloudinary.com/ddbgqzdpj/image/upload/v1767732307/Dise%C3%B1o_sin_t%C3%ADtulo_29_jszsip.png',
     path: '/proyectos/urbana',
@@ -27,7 +30,10 @@ export const developers = [
   {
     id: 'iktaria',
     name: 'IKTARIA',
+    subtitle: 'YAXCHÉ DE PEÓN',
     description: 'Lotes y macrolotes en Yaxché, una zona de alta plusvalía, perfectos para quienes buscan paz y exclusividad.',
+    longDescription: 'Iktaria Terrenos de Inversión. En el corazón de Yaxché de Peón, Iktaria ofrece terrenos ideales para inversión a mediano y largo plazo. Con más de 50 hectáreas, es un proyecto que apuesta por el futuro de Yucatán, rodeado de historia y naturaleza.',
+    mapImageId: 'map-iktaria',
     imageId: 'development-iktaria',
     logoUrl: 'https://res.cloudinary.com/ddbgqzdpj/image/upload/v1767732307/Dise%C3%B1o_sin_t%C3%ADtulo_30_etrs17.png',
     path: '/proyectos/iktaria',
@@ -52,7 +58,10 @@ export const developers = [
   {
     id: 'ameli',
     name: 'AMELI',
+    subtitle: 'CONKAL CAMPESTRE',
     description: 'Un concepto campestre residencial que redefine la vida en Yucatán, combinando naturaleza y modernidad.',
+    longDescription: 'Ameli Conkal Campestre. Desarrollo de 24 terrenos campestres ubicado entre Conkal y Yaxkukul, en una zona de alta plusvalía al norte de Mérida. Cuenta con 10 lotes de 500 m² y 14 lotes de 300 m², rodeado de privadas residenciales. Ofrece escrituración inmediata y opciones de financiamiento. Ideal para invertir o construir.',
+    mapImageId: 'map-ameli',
     imageId: 'development-ameli',
     logoUrl: 'https://res.cloudinary.com/ddbgqzdpj/image/upload/v1767732307/Dise%C3%B1o_sin_t%C3%ADtulo_31_chiwyh.png',
     path: '/proyectos/ameli',
@@ -77,7 +86,10 @@ export const developers = [
   {
     id: 'apogeo',
     name: 'APOGEO',
+    subtitle: 'SAN ANTONIO NORTE',
     description: 'Lotes residenciales de primer nivel en una de las zonas con mayor proyección y desarrollo de Mérida.',
+    longDescription: 'Apogeo Lotes Residenciales. El punto más alto de la vida residencial en Mérida. Ubicado en San Antonio Norte, una zona privilegiada, Apogeo cuenta con lotes desde 350 m² listos para construir. Un desarrollo con infraestructura de punta y seguridad 24/7.',
+    mapImageId: 'map-apogeo',
     imageId: 'development-apogeo',
     logoUrl: 'https://res.cloudinary.com/ddbgqzdpj/image/upload/v1767732307/Dise%C3%B1o_sin_t%C3%ADtulo_32_l5b9ak.png',
     path: '/proyectos/apogeo',
