@@ -27,7 +27,6 @@ export default function Footer() {
           <div>
             <h4 className="font-bold mb-4">Oficina de Ventas</h4>
             <address className="not-italic text-muted-foreground space-y-2">
-              <p>Dirección de ejemplo, 123, Mérida, Yucatán</p>
               <a href="tel:9991422396" className="block hover:text-foreground">(999) 142 2396</a>
             </address>
           </div>

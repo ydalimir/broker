@@ -9,7 +9,7 @@ import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from '
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
 import { useToast } from '@/hooks/use-toast';
-import { Facebook, Instagram, Youtube, Mail, Phone, MapPin } from 'lucide-react';
+import { Facebook, Instagram, Youtube, Mail, Phone } from 'lucide-react';
 import Link from 'next/link';
 import TikTokIcon from './icons/tiktok';
 
@@ -140,10 +140,6 @@ export default function ContactSection() {
                       <Mail className="w-5 h-5 text-primary" />
                       <span>terracapitalinversionesmx@gmail.com</span>
                     </a>
-                    <div className="flex items-center gap-4 text-muted-foreground">
-                      <MapPin className="w-5 h-5 text-primary" />
-                      <span>Dirección de ejemplo, 123, Mérida, Yucatán</span>
-                    </div>
                   </div>
                 </div>
                 
