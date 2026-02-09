@@ -136,9 +136,9 @@ export default function ContactSection() {
                       <Phone className="w-5 h-5 text-primary" />
                       <span>(999) 142 2396</span>
                     </a>
-                    <a href="mailto:contacto@terracapitalmid.com" className="flex items-center gap-4 text-muted-foreground hover:text-foreground transition-colors">
+                    <a href="mailto:terracapitalinversionesmx@gmail.com" className="flex items-center gap-4 text-muted-foreground hover:text-foreground transition-colors">
                       <Mail className="w-5 h-5 text-primary" />
-                      <span>contacto@terracapitalmid.com</span>
+                      <span>terracapitalinversionesmx@gmail.com</span>
                     </a>
                     <div className="flex items-center gap-4 text-muted-foreground">
                       <MapPin className="w-5 h-5 text-primary" />
