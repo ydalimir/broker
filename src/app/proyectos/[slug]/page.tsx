@@ -137,7 +137,7 @@ export default function ProjectPage({ params }: { params: { slug: string } }) {
                         "relative aspect-square w-full h-full min-h-[400px] md:min-h-0 rounded-2xl overflow-hidden shadow-xl border border-border/20",
                         developer.id === 'ameli' && 'bg-white'
                     )}>
-                        {mapImage && (
+                        {mapImage && mapImage.imageUrl ? (
                             <Image
                                 src={mapImage.imageUrl}
                                 alt={`Mapa de ubicación de ${developer.name}`}
@@ -145,6 +145,13 @@ export default function ProjectPage({ params }: { params: { slug: string } }) {
                                 className="object-contain"
                                 data-ai-hint={mapImage.imageHint}
                             />
+                        ) : (
+                            <div className="flex h-full items-center justify-center bg-card p-8 text-center">
+                                <div>
+                                    <h3 className="font-headline text-3xl font-bold text-primary">PRÓXIMAMENTE</h3>
+                                    <p className="mt-2 text-muted-foreground">El mapa de este increíble proyecto estará disponible muy pronto.</p>
+                                </div>
+                            </div>
                         )}
                     </div>
                 </div>
