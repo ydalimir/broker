@@ -166,7 +166,7 @@ export default function ProjectPage({ params }: { params: { slug: string } }) {
                 <div className="max-w-4xl mx-auto mt-8">
                     <div className="aspect-video rounded-lg overflow-hidden shadow-2xl border border-border/10">
                          <iframe 
-                            src="https://www.youtube.com/embed/R9yFKE6vBSI"
+                            src="https://www.youtube.com/embed/dqt2lTNjdHg"
                             title={`Video sobre ${developer.name}`}
                             frameBorder="0" 
                             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
