@@ -17,12 +17,24 @@ export default function Footer() {
           <div>
             <h4 className="font-bold mb-4">Navegación</h4>
             <ul className="space-y-2 text-muted-foreground">
-              <li><Link href="/#inicio" className="hover:text-foreground">Inicio</Link></li>
+              <li><Link href="/" className="hover:text-foreground">Inicio</Link></li>
               <li><Link href="/#proyecto" className="hover:text-foreground">Nosotros</Link></li>
               <li><Link href="/#desarrolladoras" className="hover:text-foreground">Proyectos</Link></li>
               <li><Link href="/#proposicion" className="hover:text-foreground">Propuesta</Link></li>
               <li><Link href="/#contacto" className="hover:text-foreground">Contacto</Link></li>
             </ul>
+          </div>
+           <div>
+             <h4 className="font-bold mb-4">Contacto Directo</h4>
+             <div className="relative w-40 h-40">
+                <Image 
+                    src="https://res.cloudinary.com/ddbgqzdpj/image/upload/v1770656348/WhatsApp_Bryan_Cime_tylov8.jpg" 
+                    alt="Código QR para contacto por WhatsApp"
+                    fill
+                    className="object-cover rounded-lg"
+                />
+             </div>
+             <p className="text-muted-foreground text-xs mt-2">Escanea para hablar con un asesor.</p>
           </div>
           <div>
             <h4 className="font-bold mb-4">Redes Sociales</h4>
@@ -43,18 +55,6 @@ export default function Footer() {
                 <span>TikTok</span>
               </Link>
             </div>
-          </div>
-           <div>
-             <h4 className="font-bold mb-4">Contacto Directo</h4>
-             <div className="relative w-36 h-36">
-                <Image 
-                    src="https://res.cloudinary.com/ddbgqzdpj/image/upload/v1770656348/WhatsApp_Bryan_Cime_tylov8.jpg" 
-                    alt="Código QR para contacto por WhatsApp"
-                    fill
-                    className="object-cover rounded-lg"
-                />
-             </div>
-             <p className="text-muted-foreground text-xs mt-2">Escanea para hablar con un asesor.</p>
           </div>
         </div>
       </div>
