@@ -9,7 +9,7 @@ export const developers = [
     imageId: 'development-urbana',
     logoUrl: 'https://res.cloudinary.com/ddbgqzdpj/image/upload/v1767732307/Dise%C3%B1o_sin_t%C3%ADtulo_29_jszsip.png',
     path: '/proyectos/urbana',
-    videoId: 'dqt2lTNjdHg',
+    videoId: 'ZMd7SxC4g5s',
     amenities: [
         "Escrituración inmediata: Seguridad y certeza para construir de inmediato.",
         "Infraestructura única: Calles blancas compactadas y mojoneras de piedra estilo tótem, en homenaje al patrimonio cultural de la región.",
