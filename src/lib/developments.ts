@@ -102,12 +102,11 @@ export const developers = [
         'Permisos al día',
     ],
     gallery: [
-        'development-san-antonio-norte',
-        'property-3',
-        'property-2',
-        'property-1',
-        'property-4',
-        'hero-1'
+      'san-antonio-norte-gallery-1',
+      'san-antonio-norte-gallery-2',
+      'san-antonio-norte-gallery-3',
+      'san-antonio-norte-gallery-4',
+      'san-antonio-norte-gallery-5'
     ]
   }
 ];

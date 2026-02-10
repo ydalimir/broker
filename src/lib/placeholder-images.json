@@ -209,6 +209,36 @@
       "description": "Ameli Conkal Campestre project image 6",
       "imageUrl": "https://res.cloudinary.com/ddbgqzdpj/image/upload/v1770663912/terrenos_en_conkal_campestre_20M-1-1-scaled_q8hvai.png",
       "imageHint": "investment plot"
+    },
+    {
+      "id": "san-antonio-norte-gallery-1",
+      "description": "SAN ANTONIO NORTE project gallery image 1",
+      "imageUrl": "https://res.cloudinary.com/ddbgqzdpj/image/upload/v1770690832/615263182_122154503618687789_3691678150719363189_n_eeta8x.jpg",
+      "imageHint": "residential amenities"
+    },
+    {
+      "id": "san-antonio-norte-gallery-2",
+      "description": "SAN ANTONIO NORTE project gallery image 2",
+      "imageUrl": "https://res.cloudinary.com/ddbgqzdpj/image/upload/v1770690833/614936258_122154503816687789_3061073356574886376_n_avw7d2.jpg",
+      "imageHint": "green area"
+    },
+    {
+      "id": "san-antonio-norte-gallery-3",
+      "description": "SAN ANTONIO NORTE project gallery image 3",
+      "imageUrl": "https://res.cloudinary.com/ddbgqzdpj/image/upload/v1770690832/615482295_122154503666687789_830458156499555747_n_k98rsm.jpg",
+      "imageHint": "land plot"
+    },
+    {
+      "id": "san-antonio-norte-gallery-4",
+      "description": "SAN ANTONIO NORTE project gallery image 4",
+      "imageUrl": "https://res.cloudinary.com/ddbgqzdpj/image/upload/v1770690833/614421062_122154504104687789_4048047533604671715_n_nx5q38.jpg",
+      "imageHint": "development entrance"
+    },
+    {
+      "id": "san-antonio-norte-gallery-5",
+      "description": "SAN ANTONIO NORTE project gallery image 5",
+      "imageUrl": "https://res.cloudinary.com/ddbgqzdpj/image/upload/v1770690833/626760115_122156234414687789_972428661923166462_n_vgnz73.jpg",
+      "imageHint": "community space"
     }
   ]
 }
