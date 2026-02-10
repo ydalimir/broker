@@ -91,7 +91,7 @@ export const developers = [
     imageId: 'development-san-antonio-norte',
     logoUrl: 'https://res.cloudinary.com/ddbgqzdpj/image/upload/v1770661412/IMG_FEB01_ztgcjm.png',
     path: '/proyectos/san-antonio-norte',
-    videoId: 'dqt2lTNjdHg',
+    videoId: '',
     amenities: [
         'Luminaria urbana',
         'Certeza Jurídica',
