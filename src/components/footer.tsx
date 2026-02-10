@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { Facebook, Instagram, Youtube } from 'lucide-react';
+import TikTokIcon from './icons/tiktok';
 
 export default function Footer() {
   return (
@@ -45,7 +46,7 @@ export default function Footer() {
                 <span>YouTube</span>
               </Link>
               <Link href="https://www.tiktok.com/@terracapitalmx" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-muted-foreground hover:text-foreground text-base">
-                <div className="w-5 h-5" />
+                <TikTokIcon className="w-5 h-5" />
                 <span>TikTok</span>
               </Link>
             </div>
