@@ -9,7 +9,7 @@ import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from '
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
 import { useToast } from '@/hooks/use-toast';
-import { Facebook, Instagram, Youtube, Mail, Phone, Music4 } from 'lucide-react';
+import { Facebook, Instagram, Youtube, Mail, Phone } from 'lucide-react';
 import Link from 'next/link';
 
 const formSchema = z.object({
@@ -23,7 +23,6 @@ const socialLinks = [
     { name: 'Facebook', href: 'https://www.facebook.com/share/1DWdMP2WGP/', icon: Facebook },
     { name: 'Instagram', href: 'https://www.instagram.com/cimesigues/tagged/', icon: Instagram },
     { name: 'YouTube', href: 'https://www.youtube.com/@TerraCapitalMX', icon: Youtube },
-    { name: 'TikTok', href: 'https://www.tiktok.com/@cimesigues1?is_from_webapp=1&sender_device=pc', icon: Music4 },
   ];
 
 export default function ContactSection() {
