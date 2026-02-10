@@ -27,7 +27,7 @@ export const developers = [
     id: 'iktaria',
     name: 'IKTARIA',
     subtitle: 'LOTES Y MACROLOTES EN YAXCHÉ',
-    description: 'Invierte en lotes y macrolotes en Yaxché de Peón. Propiedad privada, certeza jurídica y entrega inmediata.',
+    description: 'Invierte en lotes y macrolotes en una zona exclusiva. Propiedad privada, certeza jurídica y entrega inmediata.',
     longDescription: 'En la privilegiada comisaría de Yaxché de Peón, Iktaria se posiciona como tu mejor opción de inversión, ofreciendo lotes y macrolotes exclusivos. Contamos con lotes estándar de 10x50 metros y macrolotes de 5000 m² (50x100 metros), perfectos para cualquier escala de proyecto. Te garantizamos una inversión segura, ya que todos nuestros terrenos son propiedad privada con escrituración y entrega inmediata. Además, te ofrecemos flexibilidad con opciones de pago al contado o financiamiento adaptado a tus necesidades.',
     mapImageId: 'map-iktaria',
     imageId: 'development-iktaria',
