@@ -44,6 +44,10 @@ export default function Footer() {
                 <Youtube className="w-5 h-5" />
                 <span>YouTube</span>
               </Link>
+              <Link href="https://www.tiktok.com/@terracapitalmx" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-muted-foreground hover:text-foreground text-base">
+                <div className="w-5 h-5" />
+                <span>TikTok</span>
+              </Link>
             </div>
           </div>
         </div>
