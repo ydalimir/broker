@@ -7,10 +7,9 @@ export default function Footer() {
   return (
     <footer className="bg-card border-t border-border/50">
       <div className="container max-w-7xl mx-auto py-12 px-4">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-8 text-sm">
+        <div className="grid grid-cols-1 md:grid-cols-4 gap-8 text-sm items-center">
           <div className="text-center md:text-left">
-             <h4 className="font-bold mb-4">Contacto Directo</h4>
-             <div className="relative w-52 h-52 mx-auto md:mx-0">
+             <div className="relative w-60 h-60 mx-auto md:mx-0">
                 <Image 
                     src="https://res.cloudinary.com/ddbgqzdpj/image/upload/v1770656348/WhatsApp_Bryan_Cime_tylov8.jpg" 
                     alt="Código QR para contacto por WhatsApp"
