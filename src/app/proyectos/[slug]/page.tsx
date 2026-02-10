@@ -48,6 +48,8 @@ export default function ProjectPage({ params }: { params: { slug: string } }) {
     .map(imageId => placeholderData.placeholderImages.find(p => p.id === imageId))
     .filter((image): image is NonNullable<typeof image> => image !== undefined && image.imageUrl !== '');
 
+  const videoSrc = `https://www.youtube.com/embed/${developer.videoId}?autoplay=1&mute=1&controls=0&rel=0&modestbranding=1&iv_load_policy=3&loop=1&playlist=${developer.videoId}`;
+
 
   return (
     <div className="flex flex-col min-h-dvh bg-background text-foreground">
@@ -173,7 +175,7 @@ export default function ProjectPage({ params }: { params: { slug: string } }) {
                 <div className="max-w-4xl mx-auto mt-8">
                     <div className="aspect-video rounded-lg overflow-hidden shadow-2xl border border-border/10">
                          <iframe 
-                            src="https://www.youtube.com/embed/dqt2lTNjdHg?autoplay=1&mute=1&controls=0&rel=0&modestbranding=1&iv_load_policy=3&loop=1&playlist=dqt2lTNjdHg"
+                            src={videoSrc}
                             title={`Video sobre ${developer.name}`}
                             frameBorder="0" 
                             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 

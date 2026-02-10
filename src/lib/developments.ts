@@ -9,6 +9,7 @@ export const developers = [
     imageId: 'development-urbana',
     logoUrl: 'https://res.cloudinary.com/ddbgqzdpj/image/upload/v1767732307/Dise%C3%B1o_sin_t%C3%ADtulo_29_jszsip.png',
     path: '/proyectos/urbana',
+    videoId: 'dqt2lTNjdHg',
     amenities: [
         "Escrituración inmediata: Seguridad y certeza para construir de inmediato.",
         "Infraestructura única: Calles blancas compactadas y mojoneras de piedra estilo tótem, en homenaje al patrimonio cultural de la región.",
@@ -32,6 +33,7 @@ export const developers = [
     imageId: 'development-iktaria',
     logoUrl: 'https://res.cloudinary.com/ddbgqzdpj/image/upload/v1767732307/Dise%C3%B1o_sin_t%C3%ADtulo_30_etrs17.png',
     path: '/proyectos/iktaria',
+    videoId: 'dqt2lTNjdHg',
     amenities: [
         'Lotes desde 500 m² hasta 5000 m²',
         'Propiedad Privada',
@@ -60,6 +62,7 @@ export const developers = [
     imageId: 'development-ameli',
     logoUrl: 'https://res.cloudinary.com/ddbgqzdpj/image/upload/v1767732307/Dise%C3%B1o_sin_t%C3%ADtulo_31_chiwyh.png',
     path: '/proyectos/ameli',
+    videoId: 'vKSlPnOxYdQ',
     amenities: [
         'Planes de Financiamiento',
         'Cercanía a Puntos de Interés',
@@ -88,6 +91,7 @@ export const developers = [
     imageId: 'development-san-antonio-norte',
     logoUrl: 'https://res.cloudinary.com/ddbgqzdpj/image/upload/v1770661412/IMG_FEB01_ztgcjm.png',
     path: '/proyectos/san-antonio-norte',
+    videoId: 'dqt2lTNjdHg',
     amenities: [
         'Luminaria urbana',
         'Certeza Jurídica',
