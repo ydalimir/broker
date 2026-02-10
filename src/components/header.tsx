@@ -1,6 +1,7 @@
 'use client';
 
 import Link from 'next/link';
+import { usePathname } from 'next/navigation';
 import { Menu } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
@@ -9,11 +10,11 @@ import { cn } from '@/lib/utils';
 import Logo from './logo';
 
 const navLinks = [
-    { href: '#inicio', label: 'Inicio' },
-    { href: '#proyecto', label: 'Nosotros' },
-    { href: '#desarrolladoras', label: 'Proyectos' },
-    { href: '#proposicion', label: 'Propuesta' },
-    { href: '#contacto', label: 'Contacto' },
+    { href: '/#inicio', label: 'Inicio', sectionId: 'inicio' },
+    { href: '/#proyecto', label: 'Nosotros', sectionId: 'proyecto' },
+    { href: '/#desarrolladoras', label: 'Proyectos', sectionId: 'desarrolladoras' },
+    { href: '/#proposicion', label: 'Propuesta', sectionId: 'proposicion' },
+    { href: '/#contacto', label: 'Contacto', sectionId: 'contacto' },
 ];
 
 const phoneNumber = '529991422396';
@@ -23,10 +24,28 @@ const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(mess
 
 export default function Header() {
   const [isClient, setIsClient] = useState(false);
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const pathname = usePathname();
 
   useEffect(() => {
     setIsClient(true);
   }, []);
+
+  const handleNavClick = (
+    e: React.MouseEvent<HTMLAnchorElement>,
+    sectionId: string
+  ) => {
+    if (pathname === '/') {
+      e.preventDefault();
+      const element = document.getElementById(sectionId);
+      if (element) {
+        element.scrollIntoView({ behavior: 'smooth' });
+      }
+    }
+    // On other pages, the default Link behavior will handle navigation to `/#sectionId`
+    // After navigation, close the mobile menu if it's open
+    setMobileMenuOpen(false);
+  };
 
   return (
     <header className="sticky top-0 z-50 w-full bg-background shadow-md">
@@ -47,6 +66,7 @@ export default function Header() {
                 href={link.href}
                 className="text-foreground hover:text-primary transition-colors"
                 prefetch={false}
+                onClick={(e) => handleNavClick(e, link.sectionId)}
               >
                 {link.label}
               </Link>
@@ -61,7 +81,7 @@ export default function Header() {
       {/* Mobile Navigation */}
       <div className="md:hidden absolute top-0 right-0 h-16 flex items-center pr-4">
         {isClient && (
-          <Sheet>
+          <Sheet open={mobileMenuOpen} onOpenChange={setMobileMenuOpen}>
             <SheetTrigger asChild>
               <Button variant="ghost" size="icon" className="text-foreground hover:bg-accent">
                 <Menu className="h-6 w-6" />
@@ -70,7 +90,7 @@ export default function Header() {
             </SheetTrigger>
             <SheetContent side="right" className="bg-background">
               <nav className="grid gap-6 text-lg font-medium mt-8">
-                <Link href="/" className="flex items-center gap-2 text-lg font-semibold mb-4">
+                <Link href="/" className="flex items-center gap-2 text-lg font-semibold mb-4" onClick={() => setMobileMenuOpen(false)}>
                    <Logo />
                 </Link>
                 {navLinks.map((link) => (
@@ -78,6 +98,7 @@ export default function Header() {
                     key={link.href}
                     href={link.href}
                     className="text-muted-foreground hover:text-foreground"
+                    onClick={(e) => handleNavClick(e, link.sectionId)}
                   >
                     {link.label}
                   </Link>
