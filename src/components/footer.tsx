@@ -6,7 +6,7 @@ export default function Footer() {
   return (
     <footer className="bg-card border-t border-border/50">
       <div className="container max-w-7xl mx-auto py-12 px-4">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-8 text-sm">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-sm">
           <div>
             <h3 className="font-headline text-xl font-bold mb-4">Terra Capital MID</h3>
             <p className="text-muted-foreground text-xs">
@@ -17,18 +17,12 @@ export default function Footer() {
           <div>
             <h4 className="font-bold mb-4">Navegación</h4>
             <ul className="space-y-2 text-muted-foreground">
-              <li><Link href="/#inicio" className="hover:text-foreground">Inicio</Link></li>
+              <li><Link href="/" className="hover:text-foreground">Inicio</Link></li>
               <li><Link href="/#proyecto" className="hover:text-foreground">Nosotros</Link></li>
               <li><Link href="/#desarrolladoras" className="hover:text-foreground">Proyectos</Link></li>
               <li><Link href="/#proposicion" className="hover:text-foreground">Propuesta</Link></li>
               <li><Link href="/#contacto" className="hover:text-foreground">Contacto</Link></li>
             </ul>
-          </div>
-          <div>
-            <h4 className="font-bold mb-4">Oficina de Ventas</h4>
-            <address className="not-italic text-muted-foreground space-y-2">
-              <a href="tel:9991422396" className="block hover:text-foreground">(999) 142 2396</a>
-            </address>
           </div>
           <div>
             <h4 className="font-bold mb-4">Redes Sociales</h4>
@@ -46,6 +40,7 @@ export default function Footer() {
                 <span>YouTube</span>
               </Link>
               <Link href="https://www.tiktok.com/@terracapitalmx" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-muted-foreground hover:text-foreground text-base">
+                
                 <span>TikTok</span>
               </Link>
             </div>
