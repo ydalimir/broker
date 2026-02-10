@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import { Facebook, Instagram, Youtube } from 'lucide-react';
+import TikTokIcon from './icons/tiktok';
 
 export default function Footer() {
   return (
@@ -24,9 +25,9 @@ export default function Footer() {
               <li><Link href="/#contacto" className="hover:text-foreground">Contacto</Link></li>
             </ul>
           </div>
-           <div>
+           <div className="text-center md:text-left">
              <h4 className="font-bold mb-4">Contacto Directo</h4>
-             <div className="relative w-40 h-40">
+             <div className="relative w-52 h-52 mx-auto md:mx-0">
                 <Image 
                     src="https://res.cloudinary.com/ddbgqzdpj/image/upload/v1770656348/WhatsApp_Bryan_Cime_tylov8.jpg" 
                     alt="Código QR para contacto por WhatsApp"
@@ -34,7 +35,6 @@ export default function Footer() {
                     className="object-cover rounded-lg"
                 />
              </div>
-             <p className="text-muted-foreground text-xs mt-2">Escanea para hablar con un asesor.</p>
           </div>
           <div>
             <h4 className="font-bold mb-4">Redes Sociales</h4>
@@ -52,6 +52,7 @@ export default function Footer() {
                 <span>YouTube</span>
               </Link>
               <Link href="https://www.tiktok.com/@terracapitalmx" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-muted-foreground hover:text-foreground text-base">
+                 <TikTokIcon className="w-5 h-5" />
                 <span>TikTok</span>
               </Link>
             </div>
