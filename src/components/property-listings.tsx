@@ -23,7 +23,7 @@ export default function PropertyListings() {
                 Mérida se ha consolidado como uno de los mercados inmobiliarios con mayor crecimiento y estabilidad en México. En Terra Capital MID identificamos y conectamos oportunidades estratégicas de inversión con alto potencial de plusvalía, respaldadas por análisis de mercado, ubicación y proyección a largo plazo.
                 </p>
                 <p>
-                Nuestro portafolio de terrenos ha sido cuidadosamente seleccionado en zonas clave de desarrollo, donde el crecimiento urbano, la seguridad y la demanda sostenida convergen para transformar cada inversión en patrimonio sólido y rentable.
+                Nuestro portafolio de terrenos ha sido cuidadosamente seleccionado en zonas clave de desarrollo, donde el crecimiento urbano, la seguridad y la potencia de la demanda convergen para transformar cada inversión en patrimonio sólido y rentable.
                 </p>
             </div>
           </div>

@@ -57,7 +57,7 @@ export const developers = [
     name: 'AMELI',
     subtitle: 'CONKAL CAMPESTRE',
     description: 'Un concepto campestre residencial que redefine la vida en Yucatán, combinando naturaleza y modernidad.',
-    longDescription: 'Ameli te presenta un exclusivo desarrollo de 24 terrenos campestres en la cotizada zona de Conkal y Yaxkukul, un área de alta plusvalía al norte de Mérida. Con opciones de 300 m² y 500 m², y rodeado de privadas residenciales, es el lugar ideal para invertir o construir tu futuro. Te ofrecemos seguridad jurídica con escrituración inmediata y planes de financiamiento a tu medida.',
+    longDescription: 'Ameli te presenta un exclusivo desarrollo de terrenos campestres en la cotizada zona de Conkal y Yaxkukul, un área de alta plusvalía al norte de Mérida. Con opciones de 300 m² y 500 m², y rodeado de privadas residenciales, es el lugar ideal para invertir o construir tu futuro. Te ofrecemos seguridad jurídica con escrituración inmediata y planes de financiamiento a tu medida.',
     mapImageId: 'map-ameli',
     imageId: 'development-ameli',
     logoUrl: 'https://res.cloudinary.com/ddbgqzdpj/image/upload/v1767732307/Dise%C3%B1o_sin_t%C3%ADtulo_31_chiwyh.png',
