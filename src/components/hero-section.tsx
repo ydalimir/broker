@@ -28,7 +28,7 @@ export default function HeroSection() {
           Invierte Inteligente en el Futuro de Yucatán
           </h1>
           <p className="mt-4 text-lg md:text-xl text-white/90 max-w-2xl drop-shadow-sm animate-fade-in-up animation-delay-300 uppercase tracking-wider">
-          Tu broker de confianza para lotes y terrenos residenciales en Mérida y sus alrededores.
+          lotes y terrenos residenciales en Mérida y sus alrededores.
           </p>
         <div className="relative group mt-8 animate-fade-in-up animation-delay-600">
           <div className="absolute -inset-0.5 bg-gradient-to-r from-primary to-accent rounded-full blur opacity-50 group-hover:opacity-100 transition duration-1000 group-hover:duration-200"></div>
