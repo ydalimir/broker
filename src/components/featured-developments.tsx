@@ -67,7 +67,7 @@ export default function FeaturedDevelopments() {
         </div>
         
         <div 
-          className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"
+          className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto"
           onMouseLeave={() => setFeaturedDev('iktaria')}
         >
             {developers.map((dev) => (

@@ -1,29 +1,5 @@
 export const developers = [
   {
-    id: 'urbana',
-    name: 'URBANA',
-    subtitle: 'YAXKUKUL RESIDENCIAL',
-    description: 'Desarrollos que integran la naturaleza y el lujo, ofreciendo un estilo de vida exclusivo y en armonía con el entorno.',
-    longDescription: 'Urbana, Yaxkukul es un proyecto de terrenos que celebra la identidad cultural y el respeto por el entorno natural de Yaxkukul, Yucatán. Diseñado para quienes buscan un equilibrio entre tradición y modernidad, Urbana promueve una conexión profunda con la tierra, el sentido de comunidad y una convivencia armoniosa con el espacio.',
-    mapImageId: 'map-urbana',
-    imageId: 'development-urbana',
-    logoUrl: 'https://res.cloudinary.com/ddbgqzdpj/image/upload/v1767732307/Dise%C3%B1o_sin_t%C3%ADtulo_29_jszsip.png',
-    path: '/proyectos/urbana',
-    videoId: 'ZMd7SxC4g5s',
-    amenities: [
-        "Escrituración inmediata: Seguridad y certeza para construir de inmediato.",
-        "Infraestructura única: Calles blancas compactadas y mojoneras de piedra estilo tótem, en homenaje al patrimonio cultural de la región.",
-        "Ubicación estratégica: Proximidad a Tixkokob, Nolo y cercanía al Tren Maya, facilitando acceso y movilidad."
-    ],
-    gallery: [
-        'urbana-gallery-1',
-        'urbana-gallery-2',
-        'urbana-gallery-3',
-        'urbana-gallery-4',
-        'urbana-gallery-5'
-    ]
-  },
-  {
     id: 'iktaria',
     name: 'IKTARIA',
     subtitle: 'LOTES Y MACROLOTES EN YAXCHÉ',
