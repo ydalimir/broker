@@ -1,31 +1,18 @@
 import Image from 'next/image';
 
 export default function PropertyListings() {
-  const imageUrl = "https://res.cloudinary.com/ddbgqzdpj/image/upload/v1770654393/IMAGEN_DE_FONDO_PARA_IKTARIA_ubtnr7.png";
-
   return (
     <section id="proyecto" className="py-16 md:py-24 bg-card">
-      <div className="container max-w-5xl mx-auto px-4">
-        <div className="grid md:grid-cols-2 gap-8 md:gap-12 items-center">
-          <div className="relative aspect-square">
-            <Image
-                src={imageUrl}
-                alt="Casa moderna en un entorno natural"
-                fill
-                className="object-cover rounded-lg shadow-lg"
-                data-ai-hint="modern house"
-            />
-          </div>
-          <div>
-            <h2 className="font-headline text-3xl md:text-4xl font-bold text-primary">El Nuevo Epicentro de la Inversión Inmobiliaria</h2>
-            <div className="mt-6 space-y-4 text-muted-foreground">
-                <p>
-                Mérida se ha consolidado como uno de los mercados inmobiliarios con mayor crecimiento y estabilidad en México. En Terra Capital MID identificamos y conectamos oportunidades estratégicas de inversión con alto potencial de plusvalía, respaldadas por análisis de mercado, ubicación y proyección a largo plazo.
-                </p>
-                <p>
-                Nuestro portafolio de terrenos ha sido cuidadosamente seleccionado en zonas clave de desarrollo, donde el crecimiento urbano, la seguridad y la potencia de la demanda convergen para transformar cada inversión en patrimonio sólido y rentable.
-                </p>
-            </div>
+      <div className="container max-w-4xl mx-auto px-4 text-center">
+        <div>
+          <h2 className="font-headline text-3xl md:text-4xl font-bold text-primary">El Nuevo Epicentro de la Inversión Inmobiliaria</h2>
+          <div className="mt-8 space-y-6 text-muted-foreground text-lg leading-relaxed">
+              <p>
+              Mérida se ha consolidado como uno de los mercados inmobiliarios con mayor crecimiento y estabilidad en México. En Terra Capital MID identificamos y conectamos oportunidades estratégicas de inversión con alto potencial de plusvalía, respaldadas por análisis de mercado, ubicación y proyección a largo plazo.
+              </p>
+              <p>
+              Nuestro portafolio de terrenos ha sido cuidadosamente seleccionado en zonas clave de desarrollo, donde el crecimiento urbano, la seguridad y la potencia de la demanda convergen para transformar cada inversión en patrimonio sólido y rentable.
+              </p>
           </div>
         </div>
       </div>
