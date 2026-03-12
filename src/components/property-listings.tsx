@@ -1,5 +1,3 @@
-import Image from 'next/image';
-
 export default function PropertyListings() {
   return (
     <section id="proyecto" className="py-16 md:py-24 bg-card">

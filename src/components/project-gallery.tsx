@@ -29,6 +29,9 @@ export default function ProjectGallery({ images }: ProjectGalleryProps) {
   const [api, setApi] = useState<CarouselApi>();
   const [current, setCurrent] = useState(0);
 
+  // Limit to only the first 3 images as requested
+  const displayedImages = images.slice(0, 3);
+
   const handleImageClick = (index: number) => {
     setCurrent(index);
     setOpen(true);
@@ -47,7 +50,7 @@ export default function ProjectGallery({ images }: ProjectGalleryProps) {
   return (
     <>
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-        {images.map((image, index) => (
+        {displayedImages.map((image, index) => (
           <Card
             key={image.id}
             className="overflow-hidden group shadow-lg cursor-pointer"
@@ -72,7 +75,7 @@ export default function ProjectGallery({ images }: ProjectGalleryProps) {
           <DialogTitle className="sr-only">Galería de Imágenes del Proyecto</DialogTitle>
           <Carousel setApi={setApi} className="w-full">
             <CarouselContent>
-              {images.map((image) => (
+              {displayedImages.map((image) => (
                 <CarouselItem key={image.id}>
                   <div className="relative aspect-video w-full">
                     <Image
